@@ -1,5 +1,3 @@
-# Untitled anarchy workshop
-
 ## Overview
 
 **THE PROBLEM:** Much of PL research is done in a way that makes it easy to evaluate the work using a small number of methods - one can write formal models with proofs, implement things that can be measured or perform controlled user studies. As a result, "the course of our investigation is deflected into narrow channels of things already understood."
